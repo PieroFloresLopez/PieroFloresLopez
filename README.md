@@ -1,4 +1,4 @@
-# 👋 ¡Hola! Soy Piero Flores
+Piero Flores 
 
 ### 💻 Software Engineering Student | Full Stack Developer | Cloud & DevOps Enthusiast
 
