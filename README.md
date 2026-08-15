@@ -153,5 +153,8 @@ Despliegue de aplicaciones en un entorno Cloud mediante contenedores Docker, per
 
 🐙 **GitHub:** https://github.com/PieroFloresLopez
 
+💼 LinkedIn: https://www.linkedin.com/in/piero-flores-37151a243/
+
+
 ---
 ⭐ Siempre estoy aprendiendo nuevas tecnologías y construyendo proyectos que fortalezcan mis habilidades como futuro Ingeniero de Software, con especial interés en Backend, Cloud Computing, DevOps, Inteligencia Artificial y Arquitectura de Sistemas.
